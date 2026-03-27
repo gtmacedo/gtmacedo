@@ -1,16 +1,32 @@
-## Hi there 👋
+## Gretchen Macedo
 
-<!--
-**gtmacedo/gtmacedo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Doutora em Informática (UFAM)
+### 💼 Agente Técnico (MPAM)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+- 🌱 Aprendendo: **back-end Python e Node.js**
+- 🧠 Interesse em: Desenvolvimento de Sistemas para o setor público
+- 📫 Contato: **[gtmacedo@icomp.ufam.edu.br]**
+
+---
+
+## 🛠️ Tecnologias & Ferramentas
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,react,nodejs,mysql,postgres" />
+</p>
+
+---
+
+## 📌 Pesquisa de Doutorado
+- 🧪 [Uma Abordagem Assistida de Inspeção Funcional de Protótipos de Interface](https://sites.google.com/view/guipfi)
+
+## 🔬 Ferramentas desenvolvidas
+- 📱 [CHIF-E](https://sites.google.com/view/design-heuristics) — Catálogo de heurísticas para inspeção funcional de protótipos de interface
+- 📱 [UIProtoCheck](https://sites.google.com/view/uiprotocheck) — Checklist de propósito geral para inspeção funcional de protótipos de interface
+- 📱 [GUIPFI](https://guipfi.vercel.app/) — Ferramenta para inspeção funcional de protótipos de interface
+
+---
+
+
